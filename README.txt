@@ -1,0 +1,1 @@
+npx tsx days/1.ts

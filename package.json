@@ -1,0 +1,1 @@
+{"name":"adventofcode26","private":true,"type":"module","scripts":{"typecheck":"tsc"},"devDependencies":{"@types/node":"^20.19.43","tsx":"^4.23.15","typescript":"^7.0.2"}}
