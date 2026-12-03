@@ -28,3 +28,14 @@ export function readString(day: number): string {
 export function readChars(day: number): string[] {
   return [...readString(day).trimEnd()];
 }
+
+export function readMap(day: number): string[][] {
+  return readString(day)
+    .split(/\r?\n/)
+    .filter((line) => line !== "")
+    .map((line) => [...line]);
+}
+
+export function printMap(map: string[][]): void {
+  console.log(map.map((row) => row.join("")).join("\n"));
+}
