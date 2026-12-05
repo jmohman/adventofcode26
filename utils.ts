@@ -36,6 +36,10 @@ export function readMap(day: number): string[][] {
     .map((line) => [...line]);
 }
 
+export function readSplit(day: number, splitString:string = " "): string[] {
+  return readString(day).trimEnd().split(splitString);
+}
+
 export function printMap(map: string[][]): void {
   console.log(map.map((row) => row.join("")).join("\n"));
 }
